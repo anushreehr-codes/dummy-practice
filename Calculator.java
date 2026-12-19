@@ -7,11 +7,21 @@ public class Calculator {
     int a=sc.nextInt();
     int b=sc.nextInt();
     add(a,b);
+    mul(a,b);
+    sub(a,b);
        
     }
     public static void add(int a,int b){
         int sum=a+b;
         System.out.println(sum);
+    }
+    public static void mul(int a,int b){
+        int product=a*b;
+        System.out.println(product);
+    }
+    public static void sub(int a,int b){
+        int diff=a-b;
+        System.out.println(diff);
     }
 
 }
