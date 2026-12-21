@@ -12,6 +12,7 @@ public class Calculator {
        
     }
     public static void add(int a,int b){
+        //add function is created in the main.
         int sum=a-b;
         System.out.println(sum);
     }
