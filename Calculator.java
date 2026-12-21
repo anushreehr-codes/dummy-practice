@@ -13,7 +13,7 @@ public class Calculator {
     }
     public static void add(int a,int b){
 
-        //i made the fix using the practice-branch
+        //i made the fix using the main-branch
         int sum=a+b;
         System.out.println(sum);
     }
